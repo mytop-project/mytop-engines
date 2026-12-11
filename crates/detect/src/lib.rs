@@ -11,6 +11,8 @@
 //! below, not that the folder is its root; the walk in `folders` uses that
 //! difference the way droidtop's does.
 
+pub mod versions;
+
 use std::cell::RefCell;
 use std::collections::HashMap;
 use std::fs;

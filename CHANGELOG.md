@@ -5,6 +5,11 @@ All notable changes to mytop-engines. Versions follow [Semantic Versioning](http
 
 ## [Unreleased]
 
+### Added
+- `engines_detect::versions`: the version a game's own files declare (Ren'Py `config.version`, an RPG Maker
+  `package.json` version) and a GOG install's build id, ported from droidtop's `GameFileVersions`, so the computer
+  and the handheld read the same thing (mytop-project/tracker#867, #406).
+
 ## [0.1.1]
 
 ### Added
